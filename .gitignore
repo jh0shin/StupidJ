@@ -1,0 +1,12 @@
+.venv/
+*.app/
+__pycache__/
+.DS_Store
+
+.build/
+.idea/
+.ruff_cache/
+research/env/
+research/lab/
+research/tolgee/
+research/measurements/
